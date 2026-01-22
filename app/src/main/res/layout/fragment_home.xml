@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/white"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvVipBadge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⭐ VIP USER"
+        android:textColor="@color/game_orange"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:layout_gravity="top|end"
+        android:padding="8dp" />
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="240dp"
+        android:layout_height="240dp"
+        android:src="@drawable/game_logo"
+        android:contentDescription="Logo"
+        android:layout_marginTop="24dp" />
+
+    <!-- Game title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/game_title"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="@color/game_orange"
+        android:layout_marginTop="12dp" />
+
+    <!-- START GAME -->
+    <Button
+        android:id="@+id/fetch_activity_button"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="▶ Start Game"
+        android:textSize="20sp"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/game_orange"
+        android:layout_marginTop="48dp" />
+
+    <!-- SCOREBOARD -->
+    <Button
+        android:id="@+id/score_board_button"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🏆 Score Board"
+        android:textSize="18sp"
+        android:textColor="@color/game_blue"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_marginTop="16dp" />
+
+    <!-- VIP -->
+    <Button
+        android:id="@+id/upgrade_button"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="⭐ Upgrade to VIP"
+        android:textSize="18sp"
+        android:textColor="@color/game_blue"
+        style="?android:attr/borderlessButtonStyle"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/logout_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/game_orange"
+        android:padding="18dp"
+        android:text="LOG OUT"
+        android:textColor="@color/white"
+        android:textSize="20sp">
+    </Button>
+
+</LinearLayout>

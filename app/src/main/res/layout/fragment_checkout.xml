@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/game_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_weight="4"
+        android:gravity="center"
+        android:text="@string/upgrade_title"
+        android:textColor="@color/game_orange"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+    <TableLayout
+        android:id="@+id/compare_table"
+        android:layout_weight="6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:stretchColumns="*"
+        android:background="#FFFFFF"
+        android:padding="8dp">
+
+        <!-- Header -->
+        <TableRow>
+            <TextView
+                android:text="Feature"
+                android:textStyle="bold"
+                android:padding="8dp"
+                android:textColor="#333333"
+                android:textSize="22sp"/>
+
+            <TextView
+                android:text="Normal"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="8dp"
+                android:textSize="22sp"/>
+
+            <TextView
+                android:text="VIP"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="8dp"
+                android:textColor="@color/game_orange"
+                android:textSize="22sp"/>
+        </TableRow>
+
+        <!-- Row 1 -->
+        <TableRow>
+            <TextView
+                android:text="No Ads"
+                android:padding="8dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:text="✘"
+                android:gravity="center" />
+
+            <TextView
+                android:text="✔"
+                android:gravity="center"
+                android:textColor="@color/game_orange" />
+        </TableRow>
+
+        <!-- Row 2 -->
+        <TableRow>
+            <TextView
+                android:text="Daily Reward"
+                android:padding="8dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:text="✘"
+                android:gravity="center" />
+
+            <TextView
+                android:text="✔"
+                android:gravity="center"
+                android:textColor="@color/game_orange" />
+        </TableRow>
+
+        <!-- Row 3 -->
+        <TableRow>
+            <TextView
+                android:text="Unlock All Levels"
+                android:padding="8dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:text="✘"
+                android:gravity="center" />
+
+            <TextView
+                android:text="✔"
+                android:gravity="center"
+                android:textColor="@color/game_orange" />
+        </TableRow>
+
+        <!-- Row 4 -->
+        <TableRow>
+            <TextView
+                android:text="Bonus Coins"
+                android:padding="8dp"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:text="✘"
+                android:gravity="center" />
+
+            <TextView
+                android:text="✔"
+                android:gravity="center"
+                android:textColor="@color/game_orange" />
+        </TableRow>
+
+    </TableLayout>
+
+
+    <Button
+        android:id="@+id/googlePayButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:backgroundTint="@color/game_orange"
+        android:padding="18dp"
+        android:text="Google Pay"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Login to your Google Account to use Google Pay"
+        android:textSize="15sp"
+        android:layout_marginBottom="30dp"
+        android:layout_marginTop="10dp"/>
+
+
+</LinearLayout>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <ImageView
+        android:layout_marginTop="32dp"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/game_logo" />
+
+    <TextView
+        android:id="@+id/game_title"
+        android:layout_width="160dp"
+        android:layout_height="100dp"
+        android:gravity="center"
+        android:text="@string/game_title"
+        android:textColor="@color/game_orange"
+        android:textSize="40sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/et_username"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Username"
+        android:inputType="text"
+        android:padding="18dp"
+        android:layout_marginTop="32dp"
+        android:textSize="20sp"
+        android:background="@drawable/login_text_background"/>
+
+    <EditText
+        android:id="@+id/et_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:padding="18dp"
+        android:layout_marginTop="16dp"
+        android:textSize="20sp"
+        android:background="@drawable/login_text_background"/>
+
+    <EditText
+        android:id="@+id/et_confirm_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Confirm Password"
+        android:inputType="textPassword"
+        android:padding="18dp"
+        android:layout_marginTop="10dp"
+        android:textSize="20sp"
+        android:background="@drawable/login_text_background"/>
+
+    <Button
+        android:id="@+id/btn_register"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:backgroundTint="@color/game_orange"
+        android:padding="18dp"
+        android:text="Register"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/tv_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:text="Already have an account? Login"
+        android:textColor="@color/game_blue"
+        android:textSize="18sp"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

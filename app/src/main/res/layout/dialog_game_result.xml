@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@drawable/dialog_background">
+
+    <ImageView
+        android:id="@+id/ivWin"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_trophy"
+        android:layout_gravity="center"
+        app:tint="#FFD700"/>
+
+    <ImageView
+        android:id="@+id/ivGameOver"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/game_over"
+        android:layout_gravity="center"
+        app:tint="#F52727"/>
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="22sp"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tvTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Time: 52s"
+        android:textSize="18sp"
+        android:layout_marginTop="10dp"
+        android:gravity="center" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/btnScoreboard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Scoreboard"
+            android:backgroundTint="@color/game_orange"
+            />
+
+        <Button
+            android:id="@+id/btnPlayAgain"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Play Again"
+            android:layout_marginStart="12dp"
+            android:backgroundTint="@color/game_orange"
+            />
+    </LinearLayout>
+</LinearLayout>

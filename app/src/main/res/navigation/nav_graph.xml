@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="group5.myapplication.fragments.LoginFragment"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_playActivityFragment"
+            app:destination="@id/playActivityFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_scoreBoardFragment"
+            app:destination="@id/scoreBoardFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="group5.myapplication.fragments.RegisterFragment"
+        android:label="fragment_register"
+        tools:layout="@layout/fragment_register" >
+        <action
+            android:id="@+id/action_registerFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="group5.myapplication.fragments.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_fetchFragment"
+            app:destination="@id/fetchFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_scoreBoardFragment"
+            app:destination="@id/scoreBoardFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_checkoutFragment"
+            app:destination="@+id/checkoutFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/fetchFragment"
+        android:name="group5.myapplication.fragments.FetchFragment"
+        android:label="fragment_fetch"
+        tools:layout="@layout/fragment_fetch" >
+
+        <action
+            android:id="@+id/action_fetchFragment_to_selectFragment"
+            app:destination="@id/selectFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/selectFragment"
+        android:name="group5.myapplication.fragments.SelectFragment"
+        android:label="fragment_select"
+        tools:layout="@layout/fragment_select" >
+
+        <action
+            android:id="@+id/action_selectFragment_to_playActivityFragment"
+            app:destination="@id/playActivityFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/playActivityFragment"
+        android:name="group5.myapplication.fragments.PlayActivityFragment"
+        android:label="fragment_play"
+        tools:layout="@layout/fragment_play_activity">
+        <action
+            android:id="@+id/action_playFragment_to_checkoutFragment"
+            app:destination="@id/checkoutFragment"/>
+
+        <action
+            android:id="@+id/action_playActivityFragment_to_scoreBoardFragment"
+            app:destination="@id/scoreBoardFragment" />
+        <action
+            android:id="@+id/action_playActivityFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+
+        <argument
+            android:name="isPaidUser"
+            app:argType="boolean"
+            android:defaultValue="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/scoreBoardFragment"
+        android:name="group5.myapplication.fragments.ScoreContainerFragment"
+        tools:layout="@layout/fragment_score_container">
+        <action
+            android:id="@+id/action_scoreBoardFragment_to_homeFragment"
+            app:destination="@id/homeFragment"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/checkoutFragment"
+        android:name="group5.myapplication.fragments.CheckoutFragment"
+        android:label="fragment_checkout"
+        tools:layout="@layout/fragment_checkout">
+        <action
+            android:id="@+id/action_checkoutFragment_to_homeFragment"
+            app:destination="@+id/homeFragment" />
+    </fragment>
+
+</navigation>
+
+

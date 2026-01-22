@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Android_memoryGame</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="game_title"><![CDATA[Flip & Match!]]></string>
+    <string name="upgrade_title">Become a VIP Member</string>
+    <string name="play_activity_score">%s/6 matches</string>
+</resources>
